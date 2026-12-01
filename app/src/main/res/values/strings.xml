@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">NeuiminaVV_01_03</string>
+    <string name="registration_icon">Иконка регистрации</string>
+    <string name="registration">Регистрация</string>
+    <string name="vvod">Введите ваш логин и пароль</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="voiti">ВОЙТИ</string>
+    <string name="back">Назад</string>
+    <string name="mainmenu">на главное меню</string>
+    <string name="area_calculation">Расчет площади</string>
+    <string name="variki">1. 1-о комнатная квартира\n2. 2-х комнатная квартира\n3. 3-х комнатная квартира\n4. Студия</string>
+    <string name="count_metres">введите количество метров</string>
+    <string name="calculate">РАССЧИТАТЬ</string>
+    <string name="result">результат</string>
+    <string name="result_calculate">Результат расчета</string>
+    <string name="result_count">количество метров</string>
+</resources>

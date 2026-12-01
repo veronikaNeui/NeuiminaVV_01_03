@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue"
+    android:orientation="vertical"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="185dp"
+        android:background="@color/white"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="365dp"
+            android:layout_height="58dp"
+            android:text="@string/result_calculate"
+            android:layout_marginTop="25dp"
+            android:layout_marginStart="40dp"
+            android:textColor="@color/pink"
+            android:textSize="36sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvFinalMeters"
+        android:layout_width="160dp"
+        android:layout_height="35dp"
+        android:layout_marginStart="127dp"
+        android:layout_marginTop="110dp"
+        android:background="@drawable/bg_rounded_white"
+        android:gravity="center"
+        android:text="@string/result_count"
+        android:textColor="@color/black"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvFinalResult"
+        android:layout_width="161dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="127dp"
+        android:layout_marginTop="133dp"
+        android:background="@drawable/bg_rounded_white"
+        android:gravity="center_horizontal"
+        android:paddingTop="10dp"
+        android:text="@string/result"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnToRegistration"
+        android:layout_width="350dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="35dp"
+        android:layout_marginTop="52dp"
+        android:background="@drawable/button_one"
+        android:text="@string/registration"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="53dp"
+        android:layout_marginTop="54dp"
+        android:background="@color/white" />
+
+</LinearLayout>
