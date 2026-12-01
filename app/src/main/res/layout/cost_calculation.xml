@@ -53,15 +53,15 @@
             android:textStyle="bold" />
     </LinearLayout>
 
-    <NumberPicker
-        android:id="@+id/pickerFlatType"
+    <Spinner
+        android:id="@+id/spinnerFlatType"
         android:layout_width="333dp"
-        android:layout_height="28dp"
-        android:layout_marginHorizontal="42dp"
-        android:layout_marginTop="1dp"
+        android:layout_height="34dp"
         android:layout_marginStart="50dp"
+        android:layout_marginTop="1dp"
         android:background="@drawable/bg_spinner_outline"
-        android:descendantFocusability="blocksDescendants" />
+        android:entries="@array/flat_types"
+        android:paddingHorizontal="12dp" />
 
     <TextView
         android:layout_width="333dp"
@@ -86,7 +86,9 @@
         android:inputType="numberDecimal"
         android:textColor="@color/black"
         android:textColorHint="@color/black"
-        android:textSize="12sp" />
+        android:textSize="12sp"
+        
+        />
 
     <Button
         android:id="@+id/btnCalculate"

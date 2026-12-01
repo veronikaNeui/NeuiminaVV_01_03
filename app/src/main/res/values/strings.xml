@@ -15,4 +15,10 @@
     <string name="result">результат</string>
     <string name="result_calculate">Результат расчета</string>
     <string name="result_count">количество метров</string>
+    <string-array name="flat_types">
+        <item>1. 1-о комнатная квартира</item>
+        <item>2. 2-х комнатная квартира</item>
+        <item>3. 3-х комнатная квартира</item>
+        <item>4. Студия</item>
+    </string-array>
 </resources>
